@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音樂教學 Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #1f2937, #111827);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- 頂部導航欄 -->
+    <header class="bg-white py-4 shadow-sm">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-900">
+                <a href="#" class="rounded-md">樂音坊</a>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-gray-600">
+                <a href="#about" class="hover:text-gray-900 transition-colors duration-200 rounded-md">關於我們</a>
+                <a href="#courses" class="hover:text-gray-900 transition-colors duration-200 rounded-md">課程介紹</a>
+                <a href="#testimonials" class="hover:text-gray-900 transition-colors duration-200 rounded-md">學員見證</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主視覺區塊 -->
+    <section class="hero-bg text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-wide mb-4 animate-fade-in">讓你的音樂夢想，從這裡啟程！</h1>
+            <p class="text-lg md:text-2xl font-light mb-8 max-w-2xl mx-auto opacity-0 animate-fade-in delay-200">專業音樂教學，為你量身打造專屬學習路徑，發掘你的音樂潛能。</p>
+            <a href="#form" class="bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">立即預約免費體驗課！</a>
+        </div>
+    </section>
+
+    <!-- 課程特色區塊 -->
+    <section id="courses" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">我們與眾不同</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- 特色 1 -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <!-- <img src="https://placehold.co/600x400?font=roboto&text=Hello+World" alt="陳同學的頭像"> -->
+                    <!-- <svg class="w-20 h-20 text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 21.5c-3.3-1.6-6-4.3-7.5-7.5M21.5 12c-1.6-3.3-4.3-6-7.5-7.5"/>
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 8v4l2 2"/>
+                    </svg> -->
+                    <svg class="w-20 h-20 text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 21.5c-3.3-1.6-6-4.3-7.5-7.5M21.5 12c-1.6-3.3-4.3-6-7.5-7.5"/>
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 8v4l2 2"/>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">客製化教學</h3>
+                    <p class="text-gray-600">根據你的學習速度與目標，打造專屬課程，讓學習更有效率。</p>
+                </div>
+                <!-- 特色 2 -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <svg class="w-20 h-20 text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">資深導師團隊</h3>
+                    <p class="text-gray-600">由業界經驗豐富的音樂家親自指導，帶你走在正確的道路上。</p>
+                </div>
+                <!-- 特色 3 -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <svg class="w-20 h-20 text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 21.5L20 17V7L12 2.5L4 7V17L12 21.5Z"/>
+                        <path d="M12 2.5V12L20 17M4 7L12 12"/>
+                        <path d="M12 12L4 17"/>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">多元課程選擇</h3>
+                    <p class="text-gray-600">從樂器演奏到樂理知識，滿足你所有需求，從零開始到專業。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 學員見證區塊 -->
+    <section id="testimonials" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">他們都在這裡實現音樂夢！</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 見證 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-600 italic mb-4">"從零開始，老師很有耐心地引導我，現在已經能彈奏自己喜歡的曲子了！"</p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/48x48/cccccc/ffffff?text=1" alt="陳同學的頭像" class="w-12 h-12 rounded-full object-cover">
+                        <!-- <svg class="w-12 h-12 text-gray-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zM12 12c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                            <circle cx="12" cy="7" r="3"/>
+                            <path d="M12 14c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg> -->
+                        <span class="ml-4 font-semibold text-gray-700">- 陳同學</span>
+                    </div>
+                </div>
+                <!-- 見證 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-600 italic mb-4">"在忙碌的工作之餘，老師讓音樂變成我最好的紓壓方式，真的非常感謝！"</p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/48x48/cccccc/ffffff?text=2" alt="陳同學的頭像" class="w-12 h-12 rounded-full object-cover">
+                        <!-- <svg class="w-12 h-12 text-gray-400" viewBox="0 0 24 24" fill="currentColor">
+                             <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zM12 12c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                            <circle cx="12" cy="7" r="3"/>
+                            <path d="M12 14c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg> -->
+                        <span class="ml-4 font-semibold text-gray-700">- 林先生</span>
+                    </div>
+                </div>
+                <!-- 見證 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-600 italic mb-4">"教學內容非常豐富，不僅學會了樂器，還學到很多樂理知識，讓我對音樂有了新的認識！"</p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/48x48/cccccc/ffffff?text=3" alt="陳同學的頭像" class="w-12 h-12 rounded-full object-cover">
+                        <!-- <svg class="w-12 h-12 text-gray-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zM12 12c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                            <circle cx="12" cy="7" r="3"/>
+                            <path d="M12 14c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg> -->
+                        <span class="ml-4 font-semibold text-gray-700">- 張同學</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email 表單區塊 -->
+    <section id="form" class="py-16 md:py-24 bg-indigo-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">抓住機會！領取你的專屬音樂學習指南</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">只需填寫你的 Email，我們將立即發送免費試聽課程資訊給你。</p>
+            <form class="max-w-lg mx-auto">
+                <input type="email" placeholder="請輸入你的電子郵件" class="w-full md:w-2/3 p-4 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-pink-500 mb-4 md:mb-0">
+                <br/>
+                <br/>
+                <button type="submit" class="w-full md:w-1/3 bg-pink-500 hover:bg-pink-600 text-white font-bold py-4 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">立即領取！</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 樂音坊音樂教室. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
